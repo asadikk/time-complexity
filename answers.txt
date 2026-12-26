@@ -1,0 +1,10 @@
+1) Some of them yes, some of them not so much, although, that can be ascribed to inappropriately
+chosen input_sizes that don't work very well with the algorithm.
+
+2) Fibonacci surpirsed me the most since it initially appeared relatively stagnant but not bad
+and then boom, explosive growth.
+
+3) Built-in sort is more stagnant, quadratic sort is explosive, and
+for the last one, the input_sizes weren't selected appropriately it seems
+
+4) I would use random access since it is O(1)
